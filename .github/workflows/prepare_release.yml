@@ -47,7 +47,7 @@ jobs:
         run: git commit -am "Set development version v$dev_version"
       - id: create-pr
         name: Create Pull Request
-        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
         # create-pull-request pushes the release branch and opens the PR with the
         # app token -- functionality `gh pr create` alone does not provide.
         # zizmor: ignore[superfluous-actions]
